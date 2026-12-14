@@ -1,0 +1,16 @@
+{
+  "name": "Coder Community Giveaways",
+  "short_name": "Giveaways",
+  "description": "Giveaways, powered by Coder. Find your night, sign up to demo, vote for the top demo.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090B0B",
+  "theme_color": "#090B0B",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
